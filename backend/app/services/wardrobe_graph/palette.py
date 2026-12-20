@@ -24,7 +24,13 @@ MAX_COLORS = 5
 MIN_SHARE = 0.05
 # Se a cor dominante da foto estiver mais longe que isso de todas as cores que a pessoa ou o
 # modelo nomearam, a foto é considerada enganosa (sombra, fundo) e vale o vocabulário.
-NAMED_COLOR_MAX_DELTA_E = 30.0
+# Medido em fotos reais: um jeans lido como cinza ficou a 28,5 do azul e uma camisa branca lida
+# como bege, a 29,4 do branco; com 30 os dois passavam. 25 os rejeita.
+NAMED_COLOR_MAX_DELTA_E = 25.0
+# Cor nomeada com croma a partir daqui é "colorida": a foto precisa manter parte do croma dela,
+# senão uma peça azul lida como cinza concordaria só por estar perto em luminosidade.
+CHROMATIC_MIN_CHROMA = 25.0
+CHROMA_KEPT_MIN = 0.4
 
 SOURCE_MASK = "mask"
 SOURCE_CENTER = "center"
@@ -98,7 +104,15 @@ def _agrees_with_names(palette: Sequence[Color], named: Sequence[Color]) -> bool
     if not named or not palette:
         return True
     dominant = palette[0]
-    return min(delta_e_2000(dominant, n) for n in named) <= NAMED_COLOR_MAX_DELTA_E
+    return any(_matches_name(dominant, n) for n in named)
+
+
+def _matches_name(dominant: Color, named: Color) -> bool:
+    if delta_e_2000(dominant, named) > NAMED_COLOR_MAX_DELTA_E:
+        return False
+    if named.chroma >= CHROMATIC_MIN_CHROMA and dominant.chroma < named.chroma * CHROMA_KEPT_MIN:
+        return False
+    return True
 
 
 def build_palette(

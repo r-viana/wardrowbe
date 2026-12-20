@@ -212,3 +212,32 @@ class TestCutOut:
         cutout = cut_out(photo, _Provider((0.25, 0.15, 0.75, 0.9)))
         result = build_palette(photo, cutout.mask, ["navy"])
         assert result.source == SOURCE_MASK
+
+
+class TestPaletteAgreesWithNames:
+    """Casos medidos em fotos reais: antes disso, o limiar de 30 aceitava as duas leituras."""
+
+    @staticmethod
+    def _flat(rgb):
+        from PIL import Image
+
+        return Image.new("RGB", (64, 64), rgb)
+
+    def test_gray_photo_does_not_pass_for_a_blue_item(self):
+        from app.services.wardrobe_graph import build_palette
+
+        result = build_palette(self._flat((182, 186, 185)), None, ["blue"])
+        assert result.source == "vocabulary"
+        assert result.colors[0].rgb == (74, 125, 184)
+
+    def test_beige_cast_does_not_pass_for_a_white_item(self):
+        from app.services.wardrobe_graph import build_palette
+
+        result = build_palette(self._flat((160, 140, 119)), None, ["white"])
+        assert result.source == "vocabulary"
+
+    def test_photo_close_to_the_name_is_kept(self):
+        from app.services.wardrobe_graph import build_palette
+
+        result = build_palette(self._flat((70, 120, 180)), None, ["blue"])
+        assert result.source == "center"

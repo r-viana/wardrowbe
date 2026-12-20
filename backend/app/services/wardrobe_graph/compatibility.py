@@ -13,7 +13,7 @@ from app.utils.garment_vocabulary import FORMALITY, LAYERABLE_TOP_TYPES
 
 # Versão das regras e dos pesos. Subir quando qualquer número abaixo mudar, para que as
 # arestas gravadas sejam recalculadas.
-ENGINE_VERSION = "1"
+ENGINE_VERSION = "2"
 
 WEIGHTS = {"color": 0.4, "formality": 0.3, "season": 0.2, "pattern": 0.1}
 
