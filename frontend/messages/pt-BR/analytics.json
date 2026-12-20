@@ -1,0 +1,69 @@
+{
+  "insightColorHeavy": "Seu guarda-roupa tem muito {color} ({percent}). Considere adicionar variedade!",
+  "insightGreatTaste": "Ótimo gosto! Você aceita {percent} das sugestões.",
+  "insightLimitedColors": "Seu guarda-roupa tem pouca variedade de cores. Explore cores novas!",
+  "insightManyRejections": "Você recusa muitas sugestões. Considere atualizar suas preferências de estilo.",
+  "insightMoreBottomsThanTops": "Você tem mais peças de baixo do que de cima. Considere adicionar algumas camisas!",
+  "insightMoreTopsThanBottoms": "Você tem muito mais peças de cima do que de baixo. Considere adicionar calças ou saias!",
+  "insightMostlyLayers": "A maioria das suas peças de cima são camadas, como cardigãs e coletes. Adicione algumas básicas para usar por baixo!",
+  "insightNeverWorn": "{count, plural, one {Você tem # peça que nunca usou. Que tal montar um look com ela?} other {Você tem # peças que nunca usou. Que tal montar looks com elas?}}",
+  "insightNoOutfitsThisWeek": "Você não gerou nenhum look esta semana. Experimente receber uma sugestão!",
+  "insightStartAdding": "Comece adicionando algumas peças ao seu guarda-roupa!",
+  "insights": {
+    "acceptanceTrend": {
+      "description": "Como você tem respondido às sugestões ao longo do tempo",
+      "title": "Tendência da taxa de aceitação"
+    },
+    "colorDistribution": {
+      "description": "Cores mais comuns no seu guarda-roupa",
+      "noData": "Ainda não há dados de cor",
+      "title": "Distribuição de cores"
+    },
+    "itemTypes": {
+      "description": "Divisão por tipo de peça",
+      "noData": "Nenhuma peça ainda",
+      "title": "Tipos de peça"
+    },
+    "leastWorn": {
+      "description": "Considere usar estas",
+      "noData": "Continue registrando!",
+      "title": "Menos usadas"
+    },
+    "mostWorn": {
+      "description": "Suas favoritas",
+      "noData": "Comece a registrar seus looks!",
+      "title": "Mais usadas"
+    },
+    "neverWorn": {
+      "description": "Hora de experimentar estas?",
+      "noData": "Todas as peças já foram usadas!",
+      "title": "Nunca usadas"
+    },
+    "title": "Insights"
+  },
+  "loadError": "Não foi possível carregar as análises. Tente novamente.",
+  "percent": "{value}%",
+  "stats": {
+    "acceptanceRate": {
+      "description": "das sugestões aceitas",
+      "title": "Taxa de aceitação"
+    },
+    "avgRating": "Nota média: {rating}/5",
+    "outfitsGenerated": {
+      "description": "{count} esta semana",
+      "title": "Looks gerados"
+    },
+    "totalItems": {
+      "description": "{count} prontas para usar",
+      "title": "Total de peças"
+    },
+    "totalWears": {
+      "description": "Registre seus looks",
+      "noData": "Ainda sem dados",
+      "title": "Total de usos"
+    }
+  },
+  "subtitle": "Insights e estatísticas do seu guarda-roupa",
+  "title": "Análises",
+  "wearCount": "{count}x"
+}

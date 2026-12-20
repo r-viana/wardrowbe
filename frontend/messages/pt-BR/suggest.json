@@ -1,0 +1,108 @@
+{
+  "baseItem": {
+    "all": "Todas",
+    "basePiece": "Peça-base",
+    "change": "Alterar",
+    "chooseItem": "Escolha uma peça de roupa",
+    "chooseItemHint": "Selecione uma camisa, calça, sapato ou qualquer peça para montar o look em torno dela",
+    "clear": "Limpar",
+    "dialogDescription": "Selecione uma peça do seu guarda-roupa para montar o look em torno dela.",
+    "dialogTitle": "Escolha uma peça para o seu look",
+    "mustInclude": "Deve incluir",
+    "remove": "Remover",
+    "subtitle": "Escolha uma camisa, calça, sapato ou qualquer peça que precise aparecer no look",
+    "title": "Montar em torno de uma peça específica (opcional)"
+  },
+  "dismissOutfit": "Dispensar look",
+  "error": "Não foi possível gerar a sugestão de look. Tente novamente.",
+  "feedback": {
+    "commentsOptional": "Comentários (opcional)",
+    "commentsPlaceholder": "Algum comentário sobre este look?",
+    "didYouWear": "Você usou este look?",
+    "didYouWearDesc": "Conte se você seguiu esta recomendação para aprendermos as suas preferências.",
+    "howDidItWork": "Como este look funcionou para você?",
+    "itemsSelected": "{count, plural, one {# peça selecionada} other {# peças selecionadas}}",
+    "loadingMore": "Carregando mais...",
+    "noItemsInWardrobe": "Nenhuma peça no guarda-roupa",
+    "noMatch": "Nenhuma peça corresponde à sua busca",
+    "noWoreSomethingElse": "Não, usei outra coisa",
+    "overallRating": "Avaliação geral",
+    "rateHowItWent": "Avalie como foi",
+    "rateThisOutfit": "Avaliar este look",
+    "searchWardrobe": "Busque no seu guarda-roupa...",
+    "showingAll": "{count, plural, one {Mostrando todas as # peça} other {Mostrando todas as # peças}}",
+    "submitError": "Não foi possível enviar o feedback",
+    "submitWithCount": "Enviar ({count})",
+    "submitted": "Feedback enviado",
+    "submitting": "Enviando...",
+    "tellUsWhatYouWore": "Conte o que você usou",
+    "whatDidYouWear": "O que você usou em vez disso?",
+    "whatDidYouWearDesc": "Selecione as peças que você realmente usou. Isso nos ajuda a aprender as suas preferências.",
+    "yesWoreIt": "Sim, usei"
+  },
+  "generating": "Criando o seu look...",
+  "getSuggestion": "Receber sugestão",
+  "greeting": {
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite",
+    "morning": "Bom dia"
+  },
+  "location": {
+    "notSet": "Localização não definida",
+    "setDescription": "Defina sua localização nas configurações para receber sugestões que consideram o clima"
+  },
+  "loveIt": "Adorei",
+  "occasionPrompt": "Qual é a ocasião?",
+  "options": {
+    "allOptions": "Comparar todos",
+    "chooseThis": "Escolher este look",
+    "generateNew": "Gerar 3 novos looks",
+    "optionNumber": "Look {number}",
+    "singleView": "Visão focada",
+    "title": "{count} opções de look"
+  },
+  "outfitPreview": {
+    "familyRatings": {
+      "average": "({rating} <star></star> em média)",
+      "noRatings": "Ainda não há avaliações da família.",
+      "noRatingsPrompt": "Ainda não há avaliações da família. Seja o primeiro a avaliar!",
+      "rate": "Avaliar",
+      "title": "Avaliações da família"
+    },
+    "imageRotated": "Imagem girada",
+    "nextItem": "Próxima peça",
+    "noImage": "Sem imagem",
+    "previousItem": "Peça anterior",
+    "rotateFailed": "Não foi possível girar a imagem",
+    "rotateLeft": "Girar para a esquerda",
+    "rotateRight": "Girar para a direita",
+    "title": "Look para {occasion}",
+    "viewItemDetails": "Ver detalhes da peça"
+  },
+  "startOver": "Recomeçar",
+  "subtitle": "Vamos encontrar o look perfeito para o seu dia",
+  "tip": "Dica:",
+  "tryAnother": "Tentar outro",
+  "weather": {
+    "feelsLike": "Sensação de {temp}°",
+    "feelsLikeInline": "(sensação de {temp}°)",
+    "rainChance": "{chance}% de chuva",
+    "windSpeed": "{speed} km/h"
+  },
+  "weatherHints": {
+    "cold": "Vá de camadas: está bem frio",
+    "hot": "Escolha peças leves e que respirem",
+    "mild": "Uma jaqueta leve seria perfeita",
+    "nice": "Ótimo clima para qualquer estilo",
+    "rainy": "Leve um guarda-chuva ou uma capa de chuva",
+    "windy": "Considere algo corta-vento"
+  },
+  "weatherOverride": {
+    "active": "Clima manual ativo",
+    "condition": "Condição",
+    "overrideWeather": "Definir clima manualmente",
+    "reset": "Redefinir",
+    "temperature": "Temperatura"
+  },
+  "yourOutfit": "Seu look"
+}

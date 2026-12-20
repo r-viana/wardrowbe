@@ -1,0 +1,42 @@
+{
+  "card": {
+    "accept": "Aceitar",
+    "acceptFailed": "Não foi possível aceitar o look",
+    "didntWearThis": "Não usei este",
+    "dismiss": "Dispensar",
+    "dismissFailed": "Não foi possível dispensar o look",
+    "familyLabel": "Família:",
+    "itemFallback": "Peça",
+    "outfitAccepted": "Look aceito",
+    "outfitDismissed": "Look dispensado",
+    "rate": "Avaliar",
+    "tip": "Dica:",
+    "update": "Atualizar",
+    "viewItemDetails": "Ver detalhes da peça",
+    "woreInstead": "Usei em vez disso:"
+  },
+  "empty": {
+    "description": "O histórico de looks recomendados aparecerá aqui assim que você começar a receber sugestões.",
+    "getFirstSuggestion": "Receber a primeira sugestão",
+    "title": "Nenhum histórico de recomendações"
+  },
+  "filters": {
+    "allOccasions": "Todas as ocasiões",
+    "allStatus": "Todos os status"
+  },
+  "loadError": "Não foi possível carregar o histórico. Tente novamente.",
+  "noOutfitsForDate": "Nenhum look em {date}",
+  "outfitCount": "{count, plural, one {# look} other {# looks}}",
+  "status": {
+    "accepted": "Aceito",
+    "expired": "Expirado",
+    "pending": "Pendente",
+    "rejected": "Recusado",
+    "sent": "Enviado",
+    "skipped": "Ignorado",
+    "viewed": "Visualizado",
+    "worn": "Usado"
+  },
+  "subtitle": "Veja as recomendações de looks anteriores",
+  "title": "Histórico"
+}

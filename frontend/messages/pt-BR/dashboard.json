@@ -1,0 +1,67 @@
+{
+  "familyFeed": {
+    "browse": "Ver looks da família",
+    "description": "Veja o que a sua família está vestindo e avalie os looks",
+    "memberCount": "{count, plural, one {{count} membro em {name}} other {{count} membros em {name}}}",
+    "title": "Looks da família"
+  },
+  "insights": {
+    "empty": "Adicione mais peças e gere looks para ver insights personalizados!",
+    "title": "Insights"
+  },
+  "layout": {
+    "loading": "Carregando seu guarda-roupa..."
+  },
+  "nextScheduled": {
+    "comingUp": "Em breve",
+    "dayAtTime": "{day} às {time}",
+    "noSchedules": "Nenhum agendamento configurado",
+    "occasionOutfit": "Look para {occasion}",
+    "setUpSchedule": "Configurar agendamento",
+    "title": "Próximo agendamento",
+    "today": "Hoje",
+    "tomorrow": "Amanhã"
+  },
+  "notifications": {
+    "activeCount": "{active} de {total} ativos",
+    "addChannel": "Adicionar canal",
+    "configure": "Configurar",
+    "noChannels": "Nenhum canal configurado",
+    "title": "Notificações"
+  },
+  "pendingOutfits": {
+    "acceptFailed": "Não foi possível aceitar o look",
+    "acceptLabel": "Aceitar look",
+    "accepted": "Look aceito",
+    "allCaughtUp": "Tudo em dia",
+    "dismissFailed": "Não foi possível dispensar o look",
+    "dismissLabel": "Dispensar look",
+    "dismissed": "Look dispensado",
+    "lookbook": "Lookbook",
+    "noPending": "Nenhum look aguardando sua resposta",
+    "title": "Looks pendentes"
+  },
+  "quickActions": {
+    "addNewItem": "Adicionar nova peça",
+    "description": "Tarefas comuns para você começar",
+    "getOutfitSuggestion": "Receber sugestão de look",
+    "title": "Ações rápidas"
+  },
+  "subtitle": "Veja o que está acontecendo com o seu guarda-roupa",
+  "userFallback": "Usuário",
+  "weather": {
+    "feelsLike": "sensação de {temp}",
+    "getOutfitSuggestion": "Receber sugestão de look",
+    "locationNotSet": "Localização não definida",
+    "rainChance": "{percent}% de chance de chuva",
+    "setLocation": "Definir localização",
+    "title": "Clima de hoje"
+  },
+  "weeklySummary": {
+    "accepted": "aceitos",
+    "avgRatingValue": "Nota média: {rating}/5",
+    "outfits": "looks",
+    "title": "Esta semana"
+  },
+  "welcomeBack": "Bem-vindo de volta, {name}"
+}

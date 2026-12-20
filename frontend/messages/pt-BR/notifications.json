@@ -1,0 +1,102 @@
+{
+  "channels": {
+    "addChannel": "Adicionar canal",
+    "addFailed": "Não foi possível adicionar o canal",
+    "channelAdded": "Canal adicionado",
+    "channelDeleted": "Canal excluído",
+    "channelDisabled": "Canal desativado",
+    "channelEnabled": "Canal ativado",
+    "channelType": "Tipo de canal",
+    "deleteChannel": "Excluir canal",
+    "deleteConfirm": {
+      "description": "Isso removerá este canal de notificação e interromperá todas as notificações enviadas por ele.",
+      "title": "Excluir canal de notificação?"
+    },
+    "description": "Adicione canais para receber as recomendações diárias de looks",
+    "dialog": {
+      "description": "Configure uma nova forma de receber recomendações de looks.",
+      "title": "Canal de notificação"
+    },
+    "fields": {
+      "accessToken": "Token de acesso",
+      "emailAddress": "Endereço de e-mail *",
+      "serverUrl": "URL do servidor",
+      "topic": "Tópico *",
+      "webhookUrl": "URL do webhook *"
+    },
+    "helpers": {
+      "accessTokenOptional": "Obrigatório se o seu servidor ntfy usa autenticação",
+      "accessTokenServerDefault": "Deixe vazio para usar o token de acesso configurado neste servidor",
+      "mattermostWebhook": "Crie um webhook de entrada nas configurações do Mattermost",
+      "topicSubscribe": "Assine este tópico no seu app ntfy"
+    },
+    "invalidConfig": "Configurações inválidas",
+    "invalidConfigHint": "Estas configurações não são mais aceitas, então nada é enviado por este canal. Exclua-o e adicione-o de novo.",
+    "mobileAppRegistered": "Registrado pelo app de celular",
+    "noChannels": "Nenhum canal de notificação configurado",
+    "noChannelsDesc": "Adicione um canal para começar a receber sugestões de looks",
+    "placeholders": {
+      "accessToken": "tk_...",
+      "emailAddress": "voce@exemplo.com"
+    },
+    "priority": "Prioridade {level}",
+    "test": "Testar",
+    "testFailed": "Não foi possível enviar a notificação de teste",
+    "testSent": "Notificação de teste enviada",
+    "title": "Canais de notificação",
+    "types": {
+      "email": "E-mail",
+      "expo_push": "Push do app de celular",
+      "mattermost": "Mattermost",
+      "ntfy": "Notificações push do ntfy"
+    },
+    "validation": {
+      "emailRequired": "O endereço de e-mail é obrigatório",
+      "topicRequired": "O tópico é obrigatório para o ntfy",
+      "webhookRequired": "A URL do webhook é obrigatória para o Mattermost"
+    },
+    "webhookConfigured": "Webhook configurado"
+  },
+  "days": {
+    "friday": "Sexta-feira",
+    "monday": "Segunda-feira",
+    "saturday": "Sábado",
+    "sunday": "Domingo",
+    "thursday": "Quinta-feira",
+    "tuesday": "Terça-feira",
+    "wednesday": "Quarta-feira"
+  },
+  "deleteFailed": "Não foi possível excluir",
+  "schedule": {
+    "addFailed": "Não foi possível adicionar o agendamento",
+    "addSchedule": "Adicionar agendamento",
+    "aiOff": "A IA integrada que escolhe estes looks está desligada neste servidor, então estes agendamentos não enviam nada até ela ser ligada de novo.",
+    "dayLabel": "Dia",
+    "deleteConfirm": {
+      "description": "Isso removerá este agendamento de envio.",
+      "title": "Excluir agendamento?"
+    },
+    "deleteSchedule": "Excluir agendamento",
+    "description": "Defina quando você quer receber as recomendações de looks a cada dia",
+    "dialogDescription": "Configure quando você quer receber as recomendações de looks.",
+    "noSchedules": "Nenhum agendamento configurado",
+    "noSchedulesDesc": "Adicione um agendamento para receber sugestões diárias de looks",
+    "notifyDayBefore": "Avisar no dia anterior",
+    "notifyDayBeforeDesc": "Receba a notificação na noite anterior com a previsão do dia seguinte",
+    "notifyDayBeforeInfo": "Você receberá a notificação em {notifyDay} às {time} para o seu look de {outfitDay}.",
+    "notifyDayEvening": "Noite de {day}",
+    "occasionLabel": "Ocasião",
+    "scheduleAdded": "Agendamento adicionado",
+    "scheduleDeleted": "Agendamento excluído",
+    "scheduleDisabled": "Agendamento desativado",
+    "scheduleEnabled": "Agendamento ativado",
+    "summary": "{time} - {occasion}",
+    "timeLabel": "Horário",
+    "title": "Agendamento de envio",
+    "willNotifyDayBefore": "Avisará no dia anterior",
+    "willNotifySameDay": "Avisará no mesmo dia"
+  },
+  "subtitle": "Configure como e quando você recebe as recomendações de looks",
+  "title": "Notificações",
+  "updateFailed": "Não foi possível atualizar"
+}

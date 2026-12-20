@@ -1,0 +1,94 @@
+{
+  "bestCombinations": {
+    "description": "Pares de peças que você sempre adora usar juntas",
+    "title": "Suas melhores combinações"
+  },
+  "colorPreferences": {
+    "description": "Cores que você costuma aceitar ou recusar",
+    "noData": "Ainda não há feedback suficiente para definir as preferências de cor.",
+    "title": "Preferências de cor aprendidas"
+  },
+  "confidence": "{percent}% de confiança",
+  "dismiss": "Dispensar",
+  "insightCategoryColor": "Cor",
+  "insightCategoryOccasion": "Ocasião",
+  "insightCategoryOverall": "Geral",
+  "insightCategoryStyle": "Estilo",
+  "insightCategoryWeather": "Clima",
+  "insightColorAvoidedDescription": "Você costuma recusar looks com {color}. Vamos sugerir alternativas.",
+  "insightColorAvoidedTitle": "Não é fã de {color}",
+  "insightColorLovedDescription": "O seu feedback mostra uma forte preferência por peças {color}. Vamos priorizá-las nas suas recomendações.",
+  "insightColorLovedTitle": "Você adora {color}!",
+  "insightGreatMatchDescription": "Você aceita {percent} das nossas sugestões. Estamos aprendendo bem o seu estilo!",
+  "insightGreatMatchTitle": "Combinação perfeita!",
+  "insightHelpUsLearnDescription": "Você recusou muitas sugestões. Considere atualizar suas preferências para nos ajudar a melhorar.",
+  "insightHelpUsLearnTitle": "Ajude-nos a aprender o seu estilo",
+  "insightStyleLeaningDescription": "Pelo seu feedback, você tende aos estilos {styles}.",
+  "insightStyleLeaningTitle": "Seu estilo: {style}",
+  "interpretationDisliked": "não gosta",
+  "interpretationLiked": "gosta",
+  "interpretationNeutral": "neutro",
+  "interpretationStronglyDisliked": "não gosta nada",
+  "interpretationStronglyLiked": "gosta muito",
+  "lastUpdated": "Perfil de aprendizado atualizado em: {date}",
+  "loadError": "Não foi possível carregar os dados de aprendizado. Tente novamente.",
+  "noData": {
+    "alreadyGaveFeedback": "Já deu feedback? Clique em \"Calcular agora\" para processá-lo.",
+    "computeNow": "Calcular agora",
+    "computing": "Calculando...",
+    "description": "Comece aceitando ou recusando sugestões de looks e avaliando-os.",
+    "getOutfitSuggestions": "Receber sugestões de looks",
+    "title": "Ainda não há dados de aprendizado"
+  },
+  "occasionPatterns": {
+    "description": "O que funciona em cada ocasião",
+    "title": "Padrões por ocasião"
+  },
+  "percent": "{value}%",
+  "preferredColors": "Cores preferidas:",
+  "recompute": "Recalcular",
+  "stats": {
+    "acceptanceRate": "Taxa de aceitação",
+    "averageRating": "Nota média",
+    "feedbackGiven": "Feedbacks dados",
+    "notEnoughData": "Dados insuficientes",
+    "outOfStars": "de {max, plural, one {# estrela} other {# estrelas}}",
+    "outfitsRated": "{count, plural, one {{count} look avaliado} other {{count} looks avaliados}}",
+    "rateMoreOutfits": "Avalie mais looks",
+    "rateOutfitStyles": "Avalie os estilos dos looks",
+    "styleRating": "Avaliação de estilo",
+    "styleSatisfaction": "satisfação com o estilo",
+    "suggestionsAccepted": "das sugestões aceitas"
+  },
+  "styleInsights": {
+    "description": "O que aprendemos sobre as suas preferências",
+    "generate": "Novos insights",
+    "title": "Insights de estilo"
+  },
+  "stylePreferences": {
+    "description": "Estilos que combinam com o seu gosto",
+    "noData": "Ainda não há feedback suficiente para definir as preferências de estilo.",
+    "title": "Preferências de estilo aprendidas"
+  },
+  "subtitle": "Como a IA aprende com o seu feedback",
+  "subtitleEmpty": "Comece a avaliar looks para ajudar a IA a aprender as suas preferências",
+  "successRate": "{percent}% de sucesso",
+  "suggestedUpdates": {
+    "addToAvoid": "Adicionar às cores a evitar:",
+    "addToFavorites": "Adicionar às cores favoritas:",
+    "description": "Com base no seu feedback, sugerimos atualizar as suas preferências",
+    "title": "Atualizações de preferências sugeridas",
+    "updatePreferences": "Atualizar preferências"
+  },
+  "timesPaired": "{count}x combinadas",
+  "title": "Aprendizado da IA",
+  "weatherPreferences": {
+    "description": "Como você se veste em cada condição",
+    "layers": "~{count} camadas",
+    "title": "Preferências de clima"
+  },
+  "weatherTypeCold": "Frio",
+  "weatherTypeCool": "Fresco",
+  "weatherTypeHot": "Quente",
+  "weatherTypeMild": "Ameno"
+}

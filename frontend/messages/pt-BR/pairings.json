@@ -1,0 +1,37 @@
+{
+  "allItemTypes": "Todos os tipos de peça",
+  "card": {
+    "badge": "Combinação",
+    "builtAround": "Montado em torno de:",
+    "deleteError": "Não foi possível excluir a combinação",
+    "deletePairing": "Excluir combinação",
+    "deleted": "Combinação excluída",
+    "externalBadge": "Externa",
+    "rateThisPairing": "Avaliar esta combinação",
+    "tip": "Dica:",
+    "updateRating": "Atualizar avaliação"
+  },
+  "empty": {
+    "description": "Escolha uma peça do seu guarda-roupa e use \"Encontrar combinações\" para descobrir looks que funcionam bem juntos.",
+    "goToWardrobe": "Ir para o guarda-roupa",
+    "title": "Nenhuma combinação ainda"
+  },
+  "generate": {
+    "colorAndType": "{type} {color}",
+    "description": "A IA vai criar looks completos com esta peça",
+    "failed": "Não foi possível gerar as combinações",
+    "generate": "Gerar looks",
+    "generating": "Gerando...",
+    "numOutfits": "Número de looks",
+    "numOutfitsDesc": "Mais looks = mais variedade, mas leva mais tempo para gerar",
+    "success": "{count, plural, one {{count} look criado!} other {{count} looks criados!}}",
+    "successDesc": "Veja-os na seção Combinações",
+    "title": "Encontrar looks que combinam",
+    "viewPairings": "Ver combinações"
+  },
+  "itemTypeOption": "{type} ({count})",
+  "loadError": "Não foi possível carregar as combinações. Tente novamente.",
+  "pairingCount": "{count, plural, one {{count} combinação} other {{count} combinações}}",
+  "subtitle": "Combinações de looks geradas por IA em torno das suas peças",
+  "title": "Combinações"
+}

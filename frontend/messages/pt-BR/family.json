@@ -1,0 +1,102 @@
+{
+  "createFamily": "Criar família",
+  "createFamilyDesc": "Comece uma nova família e convide membros",
+  "editName": "Editar nome",
+  "familyName": "Nome da família",
+  "familyNameExample": "ex.: Família Silva",
+  "familyNamePlaceholder": "Nome da família",
+  "familyOutfits": {
+    "description": "Veja e avalie os looks dos membros da sua família",
+    "openFeed": "Abrir feed da família",
+    "title": "Looks da família"
+  },
+  "feed": {
+    "lookbook": "Lookbook",
+    "noFamily": {
+      "description": "Crie ou entre em uma família para ver e avaliar os looks uns dos outros.",
+      "setUpFamily": "Configurar família",
+      "title": "Entre em uma família primeiro"
+    },
+    "noMembers": {
+      "description": "Convide membros da família para começarem a ver e avaliar os looks uns dos outros.",
+      "inviteMembers": "Convidar membros",
+      "manageFamily": "Gerenciar família",
+      "title": "Ainda não há outros membros"
+    },
+    "noOutfits": {
+      "description": "{member} ainda não recebeu nenhuma recomendação de look. Volte mais tarde!",
+      "title": "Nenhum look ainda"
+    },
+    "rateOutfit": "Avaliar o look de {member}",
+    "ratingCount": "({count, plural, one {{count} avaliação} other {{count} avaliações}})",
+    "subtitle": "Veja e avalie os looks dos membros da sua família",
+    "title": "Feed da família",
+    "unknownMember": "Este membro",
+    "unknownMemberShort": "dele"
+  },
+  "invalidInviteCode": "Código de convite inválido. Confira e tente novamente.",
+  "inviteCode": "Código de convite",
+  "inviteCodeExample": "ex.: ABC123XY",
+  "inviteCodeSection": {
+    "copyCode": "Copiar código de convite",
+    "description": "Compartilhe este código com os membros da família para que possam entrar",
+    "regenerateCode": "Gerar um novo código de convite",
+    "title": "Código de convite"
+  },
+  "inviteEmailPlaceholder": "email@exemplo.com",
+  "joinFamily": "Entrar em uma família",
+  "joinFamilyDesc": "Entre em uma família existente com um código de convite",
+  "leaveConfirm": {
+    "description": "Tem certeza de que quer sair de {name}? Você poderá entrar de novo mais tarde com um código de convite.",
+    "title": "Sair da família?"
+  },
+  "leaveFamily": "Sair da família",
+  "members": {
+    "description": "Pessoas da sua família",
+    "removeConfirm": {
+      "description": "Tem certeza de que quer remover {name} da família?",
+      "title": "Remover membro?"
+    },
+    "removeMember": "Remover {name}",
+    "title": "Membros"
+  },
+  "pendingInvites": {
+    "cancelInvite": "Cancelar convite para {email}",
+    "description": "Convites que ainda não foram aceitos",
+    "expires": "Expira em {date}",
+    "title": "Convites pendentes"
+  },
+  "ratings": {
+    "addComment": "Adicionar um comentário (opcional)",
+    "ratingRemoved": "Avaliação removida",
+    "ratingSubmitted": "Avaliação enviada!",
+    "ratingUpdated": "Avaliação atualizada!",
+    "removeError": "Não foi possível remover a avaliação",
+    "removeRating": "Remover sua avaliação",
+    "selectRating": "Selecione uma avaliação",
+    "submitError": "Não foi possível enviar a avaliação",
+    "submitRating": "Enviar avaliação",
+    "updateRating": "Atualizar avaliação",
+    "yourRating": "Sua avaliação:"
+  },
+  "roles": {
+    "admin": "Administrador",
+    "member": "Membro"
+  },
+  "sendInvite": "Enviar convite",
+  "sendInviteDesc": "Convide alguém por e-mail",
+  "subtitle": "Crie ou entre em uma família para compartilhar a experiência do seu guarda-roupa",
+  "title": "Família",
+  "toasts": {
+    "codeRegenerateFailed": "Não foi possível gerar um novo código. Tente novamente.",
+    "codeRegenerated": "Novo código de convite gerado!",
+    "createFailed": "Não foi possível criar a família. Tente novamente.",
+    "created": "Família criada!",
+    "inviteFailed": "Não foi possível enviar o convite",
+    "inviteNotEmailed": "Convite salvo, mas não foi possível enviar o e-mail. Compartilhe o código de convite com a pessoa.",
+    "inviteSent": "Convite enviado!",
+    "joined": "Você entrou na família!",
+    "nameUpdateFailed": "Não foi possível atualizar o nome da família",
+    "nameUpdated": "Nome da família atualizado"
+  }
+}

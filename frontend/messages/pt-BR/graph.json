@@ -1,0 +1,80 @@
+{
+  "actions": {
+    "resync": "Recalcular",
+    "resyncError": "Não foi possível enfileirar o recálculo",
+    "resynced": "{count} peças na fila para recálculo"
+  },
+  "archetypes": {
+    "beige-coat": "Casaco bege",
+    "beige-pants": "Calça bege",
+    "brown-shoes": "Sapato marrom",
+    "dark-jeans": "Calça jeans escura",
+    "gray-sweater": "Suéter cinza",
+    "light-blue-shirt": "Camisa azul-clara",
+    "navy-blazer": "Blazer azul-marinho",
+    "navy-pants": "Calça azul-marinho",
+    "white-sneakers": "Tênis branco",
+    "white-t-shirt": "Camiseta branca"
+  },
+  "disabled": {
+    "description": "Peça ao administrador do servidor que defina GRAPH_ENGINE_ENABLED=true para usar esta página.",
+    "title": "O motor de grafo está desligado"
+  },
+  "gaps": {
+    "loadError": "Não foi possível carregar o relatório de lacunas",
+    "orphans": {
+      "description": "Estas peças formam dois looks ou menos. Combine-as com algo novo ou desapegue.",
+      "looks": "{count, plural, one {# look} other {# looks}}",
+      "none": "Todas as peças têm muitos looks.",
+      "title": "Peças que raramente combinam"
+    },
+    "suggestions": {
+      "description": "Peças básicas que liberariam mais looks novos.",
+      "newLooks": "+{count, plural, one {# look} other {# looks}}",
+      "none": "Nada a sugerir no momento.",
+      "title": "O que adicionar a seguir"
+    },
+    "total": "{count} looks válidos com as suas peças atuais",
+    "totalAtLeast": "Pelo menos {count} looks válidos com as suas peças atuais"
+  },
+  "looks": {
+    "empty": {
+      "description": "Adicione mais peças ou espere a análise das novas terminar e depois recalcule.",
+      "title": "Ainda não há looks"
+    },
+    "loadError": "Não foi possível carregar os looks",
+    "score": "{score}% de compatibilidade"
+  },
+  "reasons": {
+    "color_analogous": "Cores vizinhas",
+    "color_clash": "Cores que brigam",
+    "color_complementary": "Cores contrastantes",
+    "color_monochromatic": "Mesma família de cor",
+    "color_neutral": "Base neutra",
+    "color_unknown": "Cor desconhecida",
+    "formality_close": "Formalidade próxima",
+    "formality_far": "Formalidade distante",
+    "formality_match": "Mesma formalidade",
+    "formality_unknown": "Formalidade desconhecida",
+    "pattern_clash": "Estampas que brigam",
+    "season_adjacent": "Estação vizinha",
+    "season_match": "Combina com a estação",
+    "season_unknown": "Estação desconhecida"
+  },
+  "silhouettes": {
+    "one_piece": "Peça inteira e calçado",
+    "separates": "Peça de cima, de baixo e calçado",
+    "suit": "Terno"
+  },
+  "status": {
+    "edges": "Pares compatíveis",
+    "eligible": "Peças elegíveis",
+    "profiled": "Peças analisadas"
+  },
+  "subtitle": "Looks montados com regras de cor, formalidade e estação. Sem IA.",
+  "tabs": {
+    "gaps": "Lacunas",
+    "looks": "Looks"
+  },
+  "title": "Looks do grafo"
+}

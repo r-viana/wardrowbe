@@ -1,0 +1,80 @@
+{
+  "complete": {
+    "description": "Seu guarda-roupa está pronto. Comece a adicionar roupas e receba sugestões de looks personalizadas!",
+    "finishing": "Finalizando...",
+    "goToDashboard": "Ir para o painel",
+    "setupFailed": "Não foi possível concluir a configuração. Tente novamente.",
+    "title": "Tudo pronto!"
+  },
+  "family": {
+    "createFamily": "Criar família",
+    "createFamilyDesc": "Comece uma nova família",
+    "description": "Crie ou entre em uma família para compartilhar a experiência do guarda-roupa",
+    "error": "Não foi possível configurar a família. Tente novamente.",
+    "familyName": "Nome da família",
+    "familyNamePlaceholder": "ex.: Família Silva",
+    "inviteCode": "Código de convite",
+    "inviteCodePlaceholder": "ex.: ABC123XY",
+    "joinFamily": "Entrar em uma família",
+    "joinFamilyDesc": "Use um código de convite",
+    "joinSuccess": "Você entrou na família!",
+    "success": "Família criada com sucesso!",
+    "title": "Configuração da família"
+  },
+  "firstItem": {
+    "addToWardrobe": "Adicionar ao guarda-roupa",
+    "chooseDifferentPhoto": "Escolher outra foto",
+    "description": "Tire uma foto ou envie uma imagem de uma peça de roupa",
+    "formatHint": "PNG, JPG ou HEIC",
+    "previewAlt": "Pré-visualização",
+    "title": "Adicione sua primeira peça",
+    "typeLabel": "Que tipo de roupa é esta?",
+    "typePlaceholder": "Selecione o tipo...",
+    "uploadError": "Não foi possível enviar a peça. Tente novamente.",
+    "uploadPrompt": "Clique para enviar ou tirar uma foto",
+    "uploadSuccess": "Peça adicionada ao seu guarda-roupa!"
+  },
+  "location": {
+    "cityLabel": "Cidade/nome do local",
+    "cityPlaceholder": "ex.: São Paulo, SP",
+    "description": "Usamos isso para sugerir looks adequados ao clima",
+    "detectLocation": "Detectar minha localização",
+    "locationError": "Não foi possível detectar a localização. Digite-a manualmente.",
+    "locationSuccess": "Localização definida com sucesso!",
+    "orManual": "Ou digite manualmente",
+    "saveError": "Não foi possível salvar a localização. Tente novamente.",
+    "title": "Sua localização"
+  },
+  "skipForNow": "Pular por enquanto",
+  "steps": {
+    "family": "Família",
+    "firstItem": "Primeira peça",
+    "location": "Localização",
+    "style": "Estilo",
+    "welcome": "Boas-vindas"
+  },
+  "style": {
+    "colorsToAvoid": "Cores a evitar",
+    "colorsToAvoidDesc": "Toque nas cores que você prefere não usar",
+    "description": "Ajude-nos a entender as suas preferências de estilo",
+    "favoriteColors": "Cores favoritas",
+    "favoriteColorsDesc": "Toque nas cores que você adora usar",
+    "percentValue": "{value}%",
+    "saveError": "Não foi possível salvar as preferências de estilo.",
+    "saveSuccess": "Preferências de estilo salvas!",
+    "styleProfile": "Perfil de estilo",
+    "styleProfileDesc": "Ajuste o quanto você prefere cada estilo",
+    "title": "Seu estilo"
+  },
+  "welcome": {
+    "description": "Vamos configurar o seu guarda-roupa digital em poucos passos.",
+    "feature1": "Fotografe suas roupas",
+    "feature1Desc": "Nossa IA identifica automaticamente cores, estilos e mais",
+    "feature2": "Receba looks personalizados",
+    "feature2Desc": "Recomendações diárias com base no clima e no seu estilo",
+    "feature3": "Compartilhe com a família",
+    "feature3Desc": "Cada pessoa pode ter o seu próprio guarda-roupa personalizado",
+    "getStarted": "Começar",
+    "greeting": "Boas-vindas ao Wardrowbe{name}!"
+  }
+}

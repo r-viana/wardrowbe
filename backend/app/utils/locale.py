@@ -20,6 +20,7 @@ LANGUAGE_NAMES = {
     "fr": "French",
     "de": "German",
     "it": "Italian",
+    "pt-BR": "Brazilian Portuguese",
 }
 
 
